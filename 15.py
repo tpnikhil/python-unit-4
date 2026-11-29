@@ -1,0 +1,1 @@
+students = [    {"name": "Ravi", "marks": 75},    {"name": "Nikhil", "marks": 90},    {"name": "Sita", "marks": 82} ] ascending = sorted(students, key=lambda x: x["marks"]) descending = sorted(students, key=lambda x: x["marks"], reverse=True) print("Ascending:", ascending) print("Descending:", descending)
