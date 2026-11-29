@@ -1,0 +1,1 @@
+try:    numerator = int(input("Enter numerator: "))    denominator = int(input("Enter denominator: "))    print("Result:", numerator / denominator) except ZeroDivisionError:    print("Cannot divide by zero.") except ValueError:    print("Enter integers only.")
