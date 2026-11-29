@@ -1,0 +1,1 @@
+student = {    "name": "Nikhil",    "marks": 85,    "grade": "A" } print(student)
