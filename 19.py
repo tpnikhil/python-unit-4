@@ -1,0 +1,1 @@
+students = {    "s1": {"name": "Ravi", "marks": 85},    "s2": {"name": "Nikhil", "marks": 90} } for student in students.values():    print("Name:", student["name"])    print("Marks:", student["marks"])
