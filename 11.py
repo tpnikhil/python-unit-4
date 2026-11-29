@@ -1,0 +1,1 @@
+class InvalidSpeedError(Exception):    pass speed = int(input("Enter vehicle speed: ")) if speed < 0 or speed > 120:    raise InvalidSpeedError("Speed must be between 0 and 120 km/h.") else:    print("Valid speed:", speed)
